@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "donut_troll",
+  "version": "${version}",
+  "name": "Donut Troll (Client-side)",
+  "description": "A harmless local fake server notice screen for pranks. Nothing is sent to the server.",
+  "authors": ["ChatGPT"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.donuttroll.DonutTrollClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
